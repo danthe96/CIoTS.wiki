@@ -3,7 +3,7 @@
 We are investigating causal inference on time series. Therefore, we implemented the approach found in [this paper](https://mpra.ub.uni-muenchen.de/24841/1/MPRA_paper_24841.pdf) as well as a basic time series data generator in Python.
 In this implementation, the time lag that needs to be considered for the causal inference is estimated. 
 We aim to find and compare the performance of different methods for estimating the relevant time lag and inferring the causal relationships within time series on artificial and real-world data.
-We have conceived an iterative algorithm to discover causal structures in time series fulfilling some constraints that works without explicitly estimating the time lag.
+Based on this, we have conceived an iterative algorithm to discover causal structures in time series fulfilling some constraints that works without explicitly estimating the time lag.
 This iterative approach is documented seperately.
 
 
